@@ -1,0 +1,17 @@
+.container {
+  max-width:27rem;
+  width:100%;
+  margin: 2rem 0.5rem;
+  border: 1px solid var(--border-box-color);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  background: #fff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  & > div{
+    flex:1;
+  }
+}

@@ -1,0 +1,116 @@
+@font-face {
+  font-family: Roboto;
+  src: url('../public/fonts/Roboto-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Roboto;
+  src: url('../public/fonts/Roboto-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Roboto;
+  src: url('../public/fonts/Roboto-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: Roboto, sans-serif;
+}
+
+:root{
+  --primaryLightBlue: rgb(202 232 242);
+  --primaryMoonstone: rgb(89 165 178);
+  --primaryYellow: rgb(251 204 88);
+  --primaryDarkBlue: rgb(34 63 67);
+
+  --background-box-color: rgb(248 249 250);
+  --border-box-color: rgb(229 231 235);
+
+  --status-error: rgb(220, 80, 60);        /* Мягкий красный */
+  --status-error-hover: rgb(200, 60, 40);  /* Более темный при наведении */
+  --status-success: rgb(76, 175, 80);      /* Приятный зеленый */
+  --status-success-hover: rgb(56, 155, 60);/* Темнее при наведении */
+
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'OpenSans', sans-serif;
+  --font-accent: 'Montserrat', sans-serif;
+}
+
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+html:focus-within {
+  scroll-behavior: smooth;
+}
+
+html, body{
+  width:100%;
+  height: 100%;
+  max-width: 100vw;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+#app{
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  text-rendering: optimizeSpeed;
+  background-color: rgb(243 244 246)
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+}
+
+a{
+  text-decoration: none;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+   scroll-behavior: auto;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

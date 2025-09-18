@@ -1,0 +1,19 @@
+.search_form{
+  display: flex;
+  padding: 1rem;
+  background-color: var(--primaryLightBlue);
+  position: relative;
+  & input {
+    border-radius: 0.25rem;
+  }
+
+  & svg {
+    position: absolute;
+    right:1.25rem;
+    top:50%;
+    transform: translateY(-50%);
+    & path{
+      fill:#929292;
+    }
+  }
+}
